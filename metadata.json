@@ -1,0 +1,6 @@
+{
+  "name": "EduCloud Storage",
+  "description": "Aplikasi simulasi Cloud Bucket Storage untuk institusi pendidikan berbasis Supabase PostgreSQL, Storage, dan Auth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
